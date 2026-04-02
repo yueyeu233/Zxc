@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "zxc:block/industrial_processing_unit_idle"},
+    "facing=south": { "model": "zxc:block/industrial_processing_unit_idle", "y": 180},
+    "facing=west": { "model": "zxc:block/industrial_processing_unit_idle", "y": 270 },
+    "facing=east": { "model": "zxc:block/industrial_processing_unit_idle", "y": 90 }
+  }
+}

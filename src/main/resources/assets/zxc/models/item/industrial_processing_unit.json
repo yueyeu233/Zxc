@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "zxc:block/machine/industrial_processing_unit_idle",
+    "south": "zxc:block/machine/machine_back",
+    "east":  "zxc:block/machine/machine_left",
+    "west":  "zxc:block/machine/machine_right",
+    "up":    "zxc:block/machine/machine_top",
+    "down":  "zxc:block/machine/machine_bottom",
+    "particle": "zxc:block/machine/industrial_processing_unit_idle"
+  }
+}

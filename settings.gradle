@@ -1,5 +1,9 @@
 pluginManagement {
     repositories {
+        // 阿里云镜像放在第一位，优先使用
+        maven {
+            url = 'https://maven.aliyun.com/repository/public'
+        }
         gradlePluginPortal()
         maven {
             name = 'MinecraftForge'
@@ -10,7 +14,6 @@ pluginManagement {
         }
     }
 }
-
 plugins {
     id 'org.gradle.toolchains.foojay-resolver-convention' version '0.7.0'
 }
